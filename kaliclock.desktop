@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KaliClock
+Name[zh_CN]=桌面时钟
+Comment=可拖动、缩放、调透明度的桌面时钟
+Exec=/home/kali/.local/bin/kaliclock
+Icon=preferences-system-time
+Terminal=false
+Categories=Utility;Clock;
+StartupNotify=false
+OnlyShowIn=XFCE;
